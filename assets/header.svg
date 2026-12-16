@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 344" width="1200" height="344" role="img" aria-labelledby="title desc">
-<title id="title">你好，我是 he357</title>
+<title id="title">你好，我是 HeNovaX</title>
 <desc id="desc">AI 应用开发 · Python + Vue。青山层叠，日照江面，一叶小舟驶过。</desc>
 <defs>
   <clipPath id="box"><rect width="1200" height="344" rx="24"/></clipPath>
@@ -176,7 +176,7 @@
 <path d="M-27 4h61M-21 8h43M-10 12h30" stroke="#28645f" opacity=".55" stroke-width="2"/></g>
 <g font-family="Arial, Helvetica, sans-serif" fill="#123e41">
 <text x="74" y="98" font-size="24" font-weight="600" letter-spacing="5">你好，我是</text>
-<text x="68" y="196" font-size="116" letter-spacing="-6" font-weight="700">he357</text>
-<g transform="translate(393 135)"><rect width="55" height="55" rx="12" fill="#c85835"/><path fill="none" stroke="#fff4db" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3" d="M18 19L9 28L18 36M37 19L46 28L37 36M31 13L24 42"/></g>
+<text x="68" y="196" font-size="95" letter-spacing="-4" font-weight="700">HeNovaX</text>
+<g transform="translate(480 141)"><rect width="55" height="55" rx="12" fill="#c85835"/><path fill="none" stroke="#fff4db" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.3" d="M18 19L9 28L18 36M37 19L46 28L37 36M31 13L24 42"/></g>
 <text x="76" y="239" font-size="23" font-weight="600" letter-spacing="1" xml:space="preserve">AI 应用开发<tspan fill="#b35133">  /  </tspan>Python + Vue</text></g>
 </g></svg>
