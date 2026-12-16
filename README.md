@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="你好，我是 he357，正在用 Python 和 Vue 开发 AI 应用" />
+  <img src="./assets/header.svg" width="100%" alt="你好，我是 HeNovaX，正在用 Python 和 Vue 开发 AI 应用" />
 </p>
 
 我喜欢从日常问题出发写代码。最近在做校园学习工具，也在探索怎么用 AI 从古诗词里找取名灵感。
